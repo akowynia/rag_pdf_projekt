@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-community
+langchain-huggingface
+qdrant-client
+pymupdf
+sentence-transformers
+tqdm
